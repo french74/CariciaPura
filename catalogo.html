@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Catálogo | Caricia Pura</title>
+
+<link rel="stylesheet" href="estilos.css">
+<script defer src="script.js"></script>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Caricia Pura</div>
+
+<div class="menu">
+
+<a href="index.html">
+<svg class="icon" viewBox="0 0 24 24">
+<path d="M3 10l9-7 9 7v11a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/>
+</svg>
+Inicio
+</a>
+
+<a href="catalogo.html">
+<svg class="icon" viewBox="0 0 24 24">
+<path d="M6 7h12l-1 14H7L6 7z"/>
+<path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+</svg>
+Catálogo
+</a>
+
+<a href="contacto.html">
+<svg class="icon" viewBox="0 0 24 24">
+<path d="M21 8v8a2 2 0 0 1-2 2H5l-3 3V6a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2z"/>
+</svg>
+Contáctanos
+</a>
+
+</div>
+
+</nav>
+
+<section class="section">
+
+<h2 class="title-big">CATEGORÍAS</h2>
+
+<div class="categories">
+
+<button onclick="filter('all')">Todos</button>
+<button onclick="filter('calmantes')">Calmantes</button>
+<button onclick="filter('refrescantes')">Refrescantes</button>
+<button onclick="filter('purificantes')">Purificantes</button>
+<button onclick="filter('nutritivos')">Nutritivos</button>
+
+</div>
+
+<div class="carousel">
+
+<!-- CALMANTES -->
+
+<div class="product"
+data-cat="calmantes"
+onclick="openModal('Lavanda','Sueño Profundo','img/lavanda.png','Jabón artesanal con extracto de lavanda. Ayuda a relajar la piel y proporciona una sensación de bienestar y tranquilidad.','3.50')">
+
+<img class="soap" src="img/lavanda.png">
+<img class="label" src="img/lavanda-etiqueta.png">
+
+</div>
+
+<div class="product"
+data-cat="calmantes"
+onclick="openModal('Manzanilla','Piel Sensible','img/manzanilla.png','Ayuda a calmar la piel sensible y aporta suavidad natural.','3.50')">
+
+<img class="soap" src="img/manzanilla.png">
+<img class="label" src="img/manzanilla-etiqueta.png">
+
+</div>
+
+<div class="product"
+data-cat="calmantes"
+onclick="openModal('Rosa Mosqueta','Regeneración','img/rosa-mosqueta.png','Favorece la regeneración de la piel y ayuda a mejorar su apariencia.','3.50')">
+
+<img class="soap" src="img/rosa-mosqueta.png">
+<img class="label" src="img/rosa-mosqueta-etiqueta.png">
+
+</div>
+
+<!-- REFRESCANTES -->
+
+<div class="product"
+data-cat="refrescantes"
+onclick="openModal('Limón','Energía Natural','img/limon.png','Aporta una sensación refrescante y revitalizante para la piel.','3.50')">
+
+<img class="soap" src="img/limon.png">
+<img class="label" src="img/limon-etiqueta.png">
+
+</div>
+
+<div class="product"
+data-cat="refrescantes"
+onclick="openModal('Menta','Frescura Natural','img/menta.png','Brinda frescura y sensación revitalizante durante el baño.','3.50')">
+
+<img class="soap" src="img/menta.png">
+<img class="label" src="img/menta-etiqueta.png">
+
+</div>
+
+<div class="product"
+data-cat="refrescantes"
+onclick="openModal('Aloe Vera','Hidratación','img/aloe-vera.png','Ayuda a hidratar y suavizar la piel de forma natural.','3.50')">
+
+<img class="soap" src="img/aloe-vera.png">
+<img class="label" src="img/aloe-vera-etiqueta.png">
+
+</div>
+
+<!-- PURIFICANTES -->
+
+<div class="product"
+data-cat="purificantes"
+onclick="openModal('Carbón Activado','Detox','img/carbon.png','Limpieza profunda y sensación de frescura para la piel.','3.80')">
+
+<img class="soap" src="img/carbon.png">
+<img class="label" src="img/carbon-etiqueta.png">
+</div>
+
+<div class="product"
+data-cat="purificantes"
+onclick="openModal('Azufre','Control de Grasa','img/azufre.png','Ayuda a controlar el exceso de grasa y purificar la piel.','3.80')">
+
+<img class="soap" src="img/azufre.png">
+<img class="label" src="img/azufre-etiqueta.png">
+
+</div>
+
+<div class="product"
+data-cat="purificantes"
+onclick="openModal('Arcilla Roja','Purificante','img/arcilla-roja.png','Contribuye a limpiar y revitalizar la piel.','3.80')">
+
+<img class="soap" src="img/arcilla-roja.png">
+<img class="label" src="img/arcilla-roja-etiqueta.png">
+
+</div>
+
+<!-- NUTRITIVOS -->
+
+<div class="product"
+data-cat="nutritivos"
+onclick="openModal('Miel','Nutrición Natural','img/miel.png','Nutre profundamente la piel y aporta suavidad.','4.00')">
+
+<img class="soap" src="img/miel.png">
+<img class="label" src="img/miel-etiqueta.png">
+
+</div>
+
+<div class="product"
+data-cat="nutritivos"
+onclick="openModal('Arroz','Luminosidad','img/arroz.png','Ayuda a mantener la piel suave y luminosa.','4.00')">
+
+<img class="soap" src="img/arroz.png">
+<img class="label" src="img/arroz-etiqueta.png">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MODAL -->
+
+<div id="modal" class="modal" onclick="closeModal()">
+
+<div class="modal-box" onclick="event.stopPropagation()">
+
+<h2 id="mTitle"></h2>
+<h4 id="mNick"></h4>
+
+<div class="modal-content">
+
+<img id="mImg">
+
+<div class="info">
+
+<p id="mDesc"></p>
+
+<p id="mPrice"></p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
